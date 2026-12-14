@@ -1,0 +1,22 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"roo-code-toolkit",
+  "version":"1.0.0",
+  "description":"Roo-style focused workflows for architecture, debugging, issue investigation, pull-request repair, documentation extraction, and merge conflict analysis.",
+  "author":{"name":"My AI Development Marketplace"},
+  "license":"MIT",
+  "keywords":["architecture","debugging","github","code-review","documentation"],
+  "extensions":{"com.openai":{"interface":{
+    "displayName":"Roo Code Toolkit (Codex edition)",
+    "shortDescription":"Focused software engineering workflows",
+    "longDescription":"Codex-native skills inspired by common Roo Code workflow patterns. This is an independent adaptation, not the Roo Code extension.",
+    "developerName":"My AI Development Marketplace",
+    "category":"Developer Tools",
+    "capabilities":["Read","Write"],
+    "defaultPrompt":[
+      "Use the architect skill to plan this change before editing.",
+      "Use the debugger skill to find the root cause before changing code.",
+      "Investigate this GitHub issue and propose a verified implementation plan."
+    ]
+  }}}
+}
