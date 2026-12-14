@@ -1,0 +1,21 @@
+{
+  "name":"ralph-wiggum-loop",
+  "version":"1.0.0",
+  "description":"A bounded plan-build-test-fix loop that iterates against explicit acceptance criteria and stops safely.",
+  "author":{"name":"My AI Development Marketplace"},
+  "license":"MIT",
+  "keywords":["agentic-development","testing","automation","iteration"],
+  "skills":"./skills/",
+  "interface":{
+    "displayName":"Ralph Wiggum Loop",
+    "shortDescription":"Iterative implementation with verified exit criteria",
+    "longDescription":"A controlled agentic development loop based on the Ralph Wiggum style: define a mission, track tasks, run checks, fix failures, and stop only when criteria pass or a safety boundary is reached.",
+    "developerName":"My AI Development Marketplace",
+    "category":"Developer Tools",
+    "capabilities":["Read","Write"],
+    "defaultPrompt":[
+      "Use the Ralph loop to implement this task with explicit acceptance criteria.",
+      "Run a bounded test-fix cycle for the current change."
+    ]
+  }
+}
