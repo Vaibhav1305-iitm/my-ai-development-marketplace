@@ -1,0 +1,9 @@
+{
+  "name": "my-ai-development-marketplace",
+  "interface": {"displayName": "My AI Development Marketplace"},
+  "plugins": [
+    {"name":"roo-code-toolkit","source":{"source":"local","path":"./plugins/roo-code-toolkit"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Developer Tools"},
+    {"name":"ralph-wiggum-loop","source":{"source":"local","path":"./plugins/ralph-wiggum-loop"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Developer Tools"},
+    {"name":"coderabbit","source":{"source":"url","url":"https://github.com/coderabbitai/skills.git","sha":"218590c03ecb1eee32e457870d90234656d591e4"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Code Review"}
+  ]
+}
